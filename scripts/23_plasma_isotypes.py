@@ -1,4 +1,4 @@
-"""23_plasma_isotypes.py - plan step 7d: plasma-cell immunoglobulin heavy-chain isotype use, inflamed vs non-inflamed.
+"""23_plasma_isotypes.py - roadmap step 8d: plasma-cell immunoglobulin heavy-chain isotype use, inflamed vs non-inflamed.
 
 Inputs: immune_cell_qc_isotype_counts.csv.gz (job 5a9f3975; Ig values were exported from the log-normalised X and are converted back to raw UMI as expm1(X) * total_counts / 1e4, then rounded; 98.2 % of entries were within 0.01 of an integer before rounding),
         cell_state_labels.csv.gz, biopsy_metadata_mrvi.csv.

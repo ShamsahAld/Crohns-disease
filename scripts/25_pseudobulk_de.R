@@ -1,4 +1,4 @@
-# 25_pseudobulk_de.R - plan step 8c: pseudobulk differential expression, inflamed vs non-inflamed, per lineage and per state.
+# 25_pseudobulk_de.R - roadmap step 9c: pseudobulk differential expression, inflamed vs non-inflamed, per lineage and per state.
 # Inputs (written by 25a_prepare_pseudobulk.py): pb_units.csv, and for each unit i: pb_<i>_counts.csv.gz (genes x kept biopsies, raw summed UMI) and pb_<i>_meta.csv (sample_id, status, site, patient, biologic, age, n_cells).
 # Biopsies enter a unit only if they contribute >= 20 cells to it. Genes are filtered with edgeR::filterByExpr on the design (status + site).
 # Primary  : edgeR quasi-likelihood, TMM, design ~ site + status, robust dispersion.  logFC is log2 (inflamed / non-inflamed), BH FDR within unit.

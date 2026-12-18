@@ -1,4 +1,4 @@
-"""30_da_robustness.py - plan step 10c: robustness of the differential-abundance headline results (states and plasma IgG share).
+"""30_da_robustness.py - supplementary robustness check c: robustness of the differential-abundance headline results (states and plasma IgG share).
 
 Variants for the per-biopsy proportion tests (same primary test as 20_da_proportions.py: site-stratified van Elteren, 10,000 within-site permutations, BH over 45 states):
   base | drop HA98AC_inf (extreme biopsy, ~0 % epithelium) | drop HA27 biopsies (the only patient with both states) | additionally per state (all 33 biopsies): OLS-logit with site + biologic + age + ileocolonic disease location,

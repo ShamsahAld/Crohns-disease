@@ -1,4 +1,6 @@
-# Pathway enrichment, inflamed vs non-inflamed (plan step 9)
+# Pathway enrichment, inflamed vs non-inflamed (roadmap step 10)
+
+> **Earlier version (edgeR + MrVI).** The current expression and pathway results use edgeR + DESeq2: see `de_pathways_edgeR_DESeq2_note.md`.
 
 **Gene sets.** MSigDB Hallmark (50 sets) and Reactome (1,615 sets), human symbols, from the bundled data of msigdbr 7.5.1 (offline; the current msigdbr release downloads from zenodo.org, which is not on the network allowlist, so a dedicated R environment `r_pathway` with 7.5.1 was used). Sets are restricted to the tested background and need 10-500 genes there. BH within each unit and collection.
 

@@ -1,0 +1,21 @@
+unit,genes_tested,edgeR_sig,edgeR_and_DESeq2,called,robust,called_up,called_down,called_also_mrvi_confirmed,old_mrvi_calls
+lineage:B,6979,92,91,59,19,42,17,15,15
+lineage:T_NK,11088,788,772,678,401,389,289,155,156
+lineage:mast,2545,45,37,28,2,16,12,5,6
+lineage:myeloid,7946,41,37,33,11,21,12,10,10
+lineage:plasma,10810,971,951,472,335,302,170,166,167
+state:CD4 naive/central memory,2737,3,3,0,0,0,0,0,0
+state:CD8 GZMK+ effector-memory,2114,9,9,7,3,3,4,3,3
+state:CD8 tissue-resident memory,6152,46,43,41,29,21,20,6,7
+state:IL7R+ memory CD4,4360,43,43,38,28,16,22,13,13
+"state:IgA plasma, core",6925,486,471,267,220,165,102,95,97
+"state:IgA plasma, secretory (XBP1-high)",4626,61,53,34,19,19,15,13,16
+"state:IgA plasma, stress-response (JUN/FOS)",7167,405,396,222,156,138,84,94,96
+state:MAIT/Th17-like,3555,21,20,17,9,10,7,11,11
+state:Memory B (GPR183+),3250,7,7,3,2,3,0,2,2
+state:NK,1654,1,1,0,0,0,0,0,0
+state:Naive/activated B (HLA-DR-high),3300,0,0,0,0,0,0,0,0
+state:Resident macrophage (C1Q+ SELENOP+),4697,2,1,0,0,0,0,0,0
+state:Treg-like CD4 (CTLA4+ ICOS+),3414,41,39,34,14,17,17,16,17
+state:cDC2,4674,11,8,6,2,2,4,3,3
+state:gd/innate-like IEL,4148,5,5,4,2,2,2,2,2

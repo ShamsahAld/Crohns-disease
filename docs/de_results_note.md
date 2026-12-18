@@ -1,4 +1,6 @@
-# Within-cell-type differential expression, inflamed vs non-inflamed (plan step 8)
+# Within-cell-type differential expression, inflamed vs non-inflamed (roadmap step 9)
+
+> **Earlier version (edgeR + MrVI).** The current expression and pathway results use edgeR + DESeq2: see `de_pathways_edgeR_DESeq2_note.md`.
 
 **Design.** Two independent methods per cell unit (5 lineages and 15 states with at least 5 biopsies in each status group; low-confidence states are not analysed): (1) pseudobulk, raw UMI summed per biopsy over the unit's cells, biopsies with at least 20 cells of the unit, edgeR quasi-likelihood with TMM and design ~ site + status (all expressed genes, log2 fold change inflamed / non-inflamed, BH within unit), plus two sensitivity models: limma-voom with duplicateCorrelation(patient) as the patient-aware version, and edgeR with biologic therapy and age added; (2) MrVI per-cell differential expression on the 3,000 model genes (status effect with site and biologic fitted together), averaged over the unit's cells.
 MrVI's own cell-level p-values test a shift in the 30-dimensional latent space (95 % of cells are 'significant'), so they are not used. The gene-level MrVI quantities (mean log fold change, share of cells with the same sign) have no calibrated error, so they act as an agreement filter, and pseudobulk provides the inference.

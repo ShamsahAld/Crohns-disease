@@ -1,4 +1,4 @@
-"""22_export_cell_qc_isotypes.py - plan step 7d helper: per-cell QC values and immunoglobulin constant-region counts for the 61,538 immune cells (full-gene file, raw counts).
+"""22_export_cell_qc_isotypes.py - roadmap step 8d helper: per-cell QC values and immunoglobulin constant-region counts for the 61,538 immune cells (full-gene file, raw counts).
 Output: out/immune_cell_qc_isotype_counts.csv.gz (barcode, QC columns present in obs, raw UMI of IG constant genes + JCHAIN, total heavy-chain UMI) and out/obs_columns.txt."""
 import os, numpy as np, pandas as pd, anndata as ad, scipy.sparse as sp
 PROC = os.environ.get("GSE_PROC", os.path.expanduser("~/.claude-science-scratch/gse266616/processed")); OUT = os.environ.get("GSE_OUT", "out"); os.makedirs(OUT, exist_ok=True)

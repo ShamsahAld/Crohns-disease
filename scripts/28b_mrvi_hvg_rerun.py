@@ -1,4 +1,4 @@
-"""28_mrvi_hvg_sensitivity.py - plan step 10a: does the MrVI abundance result depend on the number of highly variable genes?
+"""28_mrvi_hvg_sensitivity.py - supplementary robustness check a: does the MrVI abundance result depend on the number of highly variable genes?
 
 For N in (2000, 5000) the HVG list is rebuilt with exactly the step-1 procedure (Seurat v3 'paper' vote-first rule on raw counts, batch_key = biopsy, same exclusions: MT/ribo/Hb/V(D)J/sex genes, all IG*/JCHAIN genes, epithelial-dominant genes);
 the N = 3000 call is repeated first and must reproduce the existing list (assert).  Then MrVI is retrained as in step 4 (biopsy = sample, batch 128, early stopping, seed 0, CPU) and per-biopsy cell densities are exported for the differential-abundance test.

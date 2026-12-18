@@ -1,0 +1,22 @@
+# DE run (edgeR + DESeq2), 2026-12-02
+R version 4.5.3 (2026-03-11) 
+edgeR 4.10.7 
+limma 3.68.5 
+DESeq2 1.50.2 
+apeglm 1.32.0 
+libPaths:
+~/.claude-science-scratch/de_deseq2_run/Renv/lib/R/library
+R version 4.5.3 (2026-03-11) -- "Reassured Reassurer"
+  bioconductor-apeglm                1.32.0        r45ha27e39d_0         bioconda   
+  bioconductor-deseq2                1.50.2        r45ha27e39d_0         bioconda   
+  bioconductor-edger                 4.10.7        r45h262fe30_0         bioconda   
+  bioconductor-limma                 3.68.5        r45h262fe30_0         bioconda   
+  r-base                             4.5.3         hd9d65d3_6            conda-forge
+
+# gene calls + pathways run, 2026-12-02
+# runtime versions 2026-12-02T17:24:13+04:00
+R version 4.4.3 (2025-02-28) 
+fgsea 1.32.2 
+msigdbr 7.5.1 
+data.table 1.18.6.1 
+python 3.12.3 numpy 2.5.4 pandas 3.0.6

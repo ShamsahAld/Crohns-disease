@@ -1,4 +1,4 @@
-# Immune cell-state annotation (plan step 5)
+# Immune cell-state annotation (roadmap step 7)
 
 **Input:** 61,538 immune cells (15% MT cap) from 33 inflamed/non-inflamed biopsies, MrVI latent space (u, 10 dimensions).
 **Method:** per-lineage Leiden clustering on the MrVI u-space (T/NK 13, plasma 7, myeloid 18, B 9, mast 5 = 52 clusters), then manual annotation of each cluster from marker-score tables and the dot plot (fig06f). Evidence per cluster is in `cluster_to_state_labels.csv`; cell-level labels are in `cell_state_labels.csv.gz`. Two neutrophil clusters (myeloid_14, 208 cells; myeloid_15, 853 cells) are merged, which gives 51 named states.

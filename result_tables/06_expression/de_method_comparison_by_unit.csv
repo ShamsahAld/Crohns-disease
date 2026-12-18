@@ -1,0 +1,21 @@
+unit,genes_tested,edgeR_FDR<0.05,DESeq2_padj<0.05,both_significant,both_same_direction,DESeq2_padj_NA,both_opposite_direction
+lineage:B,6979,92,188,91,91,1,0
+lineage:T_NK,11088,791,914,775,775,1,0
+lineage:mast,2545,45,119,37,37,1185,0
+lineage:myeloid,7946,41,193,37,37,784,0
+lineage:plasma,10810,975,1147,955,955,5,0
+state:CD4 naive/central memory,2737,3,5,3,3,0,0
+state:CD8 GZMK+ effector-memory,2114,9,23,9,9,0,0
+state:CD8 tissue-resident memory,6152,46,56,43,43,0,0
+state:IL7R+ memory CD4,4360,43,57,43,43,0,0
+"state:IgA plasma, core",6925,486,622,471,471,4,0
+"state:IgA plasma, secretory (XBP1-high)",4626,61,135,53,53,721,0
+"state:IgA plasma, stress-response (JUN/FOS)",7167,405,526,396,396,3,0
+state:MAIT/Th17-like,3555,21,39,20,20,0,0
+state:Memory B (GPR183+),3250,7,43,7,7,441,0
+state:NK,1654,1,3,1,1,1,0
+state:Naive/activated B (HLA-DR-high),3300,0,4,0,0,1,0
+state:Resident macrophage (C1Q+ SELENOP+),4697,2,50,1,1,3916,0
+state:Treg-like CD4 (CTLA4+ ICOS+),3414,41,51,39,39,0,0
+state:cDC2,4674,11,47,8,8,1904,0
+state:gd/innate-like IEL,4148,5,13,5,5,3,0

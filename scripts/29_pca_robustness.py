@@ -1,4 +1,4 @@
-"""29_pca_robustness.py - plan step 10b: robustness of the biopsy-level pseudobulk PCA 'inflammation' signal.
+"""29_pca_robustness.py - supplementary robustness check b: robustness of the biopsy-level pseudobulk PCA 'inflammation' signal.
 
 Replicates 05c_pseudobulk_pca.py (counts of the QC-passed cells of a biopsy summed -> log2 CPM -> most variable genes -> PCA over biopsies), for two cell sets:
  'all cells'    = all QC-passed cells (25 % MT cap), 'immune cells' = immune compartment with pct_counts_mt <= 15 (the 61,538 cells used for MrVI);

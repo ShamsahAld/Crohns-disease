@@ -1,4 +1,4 @@
-"""24c_mrvi_de_aggregate.py - plan step 8b: MrVI per-cell differential expression (status, site, biologic as sample covariates), aggregated per lineage and per state.
+"""24c_mrvi_de_aggregate.py - roadmap step 9b: MrVI per-cell differential expression (status, site, biologic as sample covariates), aggregated per lineage and per state.
 
 MrVI's per-cell 'pvalue'/'padj' test a shift in the 30-dimensional latent space, not individual genes (95 % of cells are 'significant' for status in the probe), so they are not used for gene calls.
 Gene-level outputs used: per-cell log fold change 'lfc' (covariate effect on expression of each gene, others held fixed), its posterior sd 'lfc_std' and 'pde' = posterior probability |lfc| > delta (0.3).

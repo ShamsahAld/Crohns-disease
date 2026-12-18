@@ -1,4 +1,4 @@
-"""25a_prepare_pseudobulk.py - plan step 8c helper: split pseudobulk_counts.npz (24b) into per-unit count tables and metadata for 25_pseudobulk_de.R.
+"""25a_prepare_pseudobulk.py - roadmap step 9c helper: split pseudobulk_counts.npz (24b) into per-unit count tables and metadata for 25_pseudobulk_de.R.
 Units: the 5 lineages and every state with confidence high or medium. Biopsies enter a unit only with >= 20 cells of it; genes with < 10 summed UMI in the unit are dropped before edgeR's filterByExpr.
 Outputs (folder pbde/): pb_units.csv, pb_<i>_counts.csv.gz (genes x biopsies), pb_<i>_meta.csv (sample_id, status, site, patient, biologic, age, n_cells)."""
 import os, numpy as np, pandas as pd

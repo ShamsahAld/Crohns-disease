@@ -1,4 +1,4 @@
-"""18_annotate_immune_states.py - roadmap step 7 (plan step 5): immune cell-state clusters + marker evidence on the MrVI latent space.
+"""18_annotate_immune_states.py - roadmap step 7: immune cell-state clusters + marker evidence on the MrVI latent space.
 
 Input : $GSE_PROC/06_immune_mrvi_input.h5ad (61,538 cells x 30,675 genes, X = log1p(CP10k), layers['counts']) and mrvi_immune_cells_latent.csv.gz (MrVI u + UMAP from step 4)
 Method: per lineage (T/NK, plasma, myeloid, B, mast) build a 20-NN graph on the sample-unaware MrVI latent u and run Leiden (resolution per lineage below);

@@ -1,4 +1,4 @@
-# 27_pathway_enrichment.R - plan step 9: pathway enrichment of the inflamed vs non-inflamed changes per cell unit.
+# 27_pathway_enrichment.R - roadmap step 10: pathway enrichment of the inflamed vs non-inflamed changes per cell unit.
 # Input : de_pseudobulk_mrvi_all.csv.gz (26_de_calls.py)   Gene sets: MSigDB Hallmark (H) and Reactome (C2:CP:REACTOME) from the msigdbr package (offline, human symbols).
 # (1) ORA on CALLED genes (both methods agree), up and down separately. Background = genes tested in the unit AND among the 3,000 MrVI model genes (only those can be called).
 # (2) ORA on the BROAD robust list = robust calls + pseudobulk-only robust genes outside the MrVI gene set; background = all genes tested in the unit.

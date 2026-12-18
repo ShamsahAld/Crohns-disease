@@ -1,4 +1,4 @@
-# 25b_pseudobulk_de_robustness.R - plan step 10d: robustness of the pseudobulk DE to (a) dropping the extreme biopsy HA98AC_inf and (b) a fuller covariate model (site + biologic + age + ileocolonic disease location).
+# 25b_pseudobulk_de_robustness.R - supplementary robustness check d: robustness of the pseudobulk DE to (a) dropping the extreme biopsy HA98AC_inf and (b) a fuller covariate model (site + biologic + age + ileocolonic disease location).
 # Same inputs and edgeR quasi-likelihood pipeline as 25_pseudobulk_de.R. Output: pseudobulk_de_robustness.csv (unit, gene, logFC/FDR for each variant).
 suppressMessages({library(edgeR); library(limma)}); wd <- "pbde"; units <- read.csv(file.path(wd, "pb_units.csv"), stringsAsFactors = FALSE); bm <- read.csv("biopsy_metadata_mrvi.csv", stringsAsFactors = FALSE); bm$ileocolonic <- as.numeric(grepl("^ileocolonic", bm$cd_history)); rownames(bm) <- bm$sample_id
 out <- list()

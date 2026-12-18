@@ -1,4 +1,4 @@
-# Comparison with the source preprint and published single-cell studies (plan step 11)
+# Comparison with the source preprint and published single-cell studies (roadmap step 11)
 
 All numbers for 'this analysis' come from the saved tables (33 primary biopsies, 17 inflamed vs 16 non-inflamed, biopsy as the unit, site-adjusted, BH within the analysis, exploratory). Published findings are taken from the cited sources; where a source text was not read in full this is stated.
 

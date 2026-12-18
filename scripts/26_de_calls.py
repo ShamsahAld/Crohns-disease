@@ -1,4 +1,4 @@
-"""26_de_calls.py - plan step 8d: combine pseudobulk (edgeR / limma-voom) and MrVI differential expression into gene calls.
+"""26_de_calls.py - roadmap step 9d: combine pseudobulk (edgeR / limma-voom) and MrVI differential expression into gene calls.
 
 Inputs : pbde/pseudobulk_de_results.csv (25_pseudobulk_de.R), mrvi_de_unit_gene_stats.npz (24c), pseudobulk_counts.npz (24b), epithelial_dominant_genes.csv (step 1).
 Call   : a gene is CALLED in a unit (lineage or state) when ALL of

@@ -1,4 +1,4 @@
-"""19_mrvi_da_persample.py - plan step 7a: per-sample cell densities from the trained immune MrVI model, for differential abundance.
+"""19_mrvi_da_persample.py - roadmap step 8a: per-sample cell densities from the trained immune MrVI model, for differential abundance.
 
 Input : $GSE_PROC/06_immune_mrvi_input_hvg.h5ad + trained model $GSE_PROC/mrvi_immune_model (step 4; nothing is retrained).
 Method: model.differential_abundance(sample_cov_keys=[status, site, biologic], compute_log_enrichment=True). The dataset has, for every cell, log p(u | aggregated posterior of biopsy s)

@@ -1,4 +1,4 @@
-"""24b_pseudobulk_export.py - plan step 8a: pseudobulk raw-count sums per biopsy for every lineage and for each state with enough cells (all 30,675 genes, counts layer).
+"""24b_pseudobulk_export.py - roadmap step 9a: pseudobulk raw-count sums per biopsy for every lineage and for each state with enough cells (all 30,675 genes, counts layer).
 
 Input : $GSE_PROC/06_immune_mrvi_input.h5ad (raw counts in layers['counts']), cell_state_labels.csv.gz (step 5; barcode -> state, confidence, lineage).
 Units : 5 lineages (cells in non-excluded states) and every non-excluded state that has >= 10 biopsies with >= 20 cells and >= 800 cells overall.

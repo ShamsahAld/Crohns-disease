@@ -1,4 +1,4 @@
-"""21_mrvi_da_permutation.py - plan step 7c: MrVI differential abundance (inflamed vs non-inflamed) with a biopsy-label permutation null.
+"""21_mrvi_da_permutation.py - roadmap step 8c: MrVI differential abundance (inflamed vs non-inflamed) with a biopsy-label permutation null.
 
 Inputs: da_persample_logprobs.npz (job 42f405db: log p(u_cell | aggregated posterior of biopsy s) for 61,538 cells x 33 biopsies), cell_state_labels.csv.gz, biopsy_metadata_mrvi.csv.
 Score of a cell = log mean_{inflamed biopsies, own biopsy omitted} p - log mean_{non-inflamed biopsies, own omitted} p; this reproduces MrVI's own status_log_enrichs exactly (max |diff| = 0).

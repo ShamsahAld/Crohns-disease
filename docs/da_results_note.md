@@ -1,4 +1,4 @@
-# Differential abundance, inflamed vs non-inflamed (plan step 7)
+# Differential abundance, inflamed vs non-inflamed (roadmap step 8)
 
 **Scope.** 33 primary biopsies (17 inflamed: 11 terminal ileum + 6 ascending colon; 16 non-inflamed: 8 + 8). 45 analysed immune states (51 states minus 6 'exclude' states, 680 cells). Smallest biopsy has 517 analysed immune cells.
 The biopsy is the unit; all p-values are exploratory; BH q-values are computed across the 45 states. Adjacent-to-inflamed and non-IBD biopsies are not used here.

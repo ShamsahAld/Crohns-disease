@@ -1,4 +1,4 @@
-"""20_da_proportions.py - plan step 7b: differential abundance of immune cell states, inflamed vs non-inflamed, from per-biopsy proportions.
+"""20_da_proportions.py - roadmap step 8b: differential abundance of immune cell states, inflamed vs non-inflamed, from per-biopsy proportions.
 
 Inputs (workspace): cell_state_labels.csv.gz (step 5), biopsy_metadata_mrvi.csv (step 1), qc_summary_per_sample.csv (step 3: n_kept = all cells per biopsy at the 25 % MT cap).
 Unit = biopsy (33: 17 inflamed, 16 non-inflamed; 11+6 vs 8+8 TI+AC).  Primary denominator = immune cells in non-excluded states of the same biopsy.
